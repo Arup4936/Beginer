@@ -1,0 +1,5 @@
+num1 = input('Enter first no:')
+num2 = input('Enter second no:')
+sum = float(num1) + float(num2)
+# print(f"The sum of {num1} and {num2} is {sum}")
+print('The sum of {0} and {1} is {2}' .format(num1, num2,sum))
